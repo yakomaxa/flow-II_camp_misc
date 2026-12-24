@@ -1,0 +1,7 @@
+sudo apt install \
+    libglew-dev \
+    libglm-dev \
+    libxml2-dev \
+    libfreetype-dev \
+    libpng-dev
+    
